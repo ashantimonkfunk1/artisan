@@ -1,0 +1,6 @@
+{
+  "name": "ArtisanXpress",
+  "description": "ArtisanXpress is a premier platform connecting clients in Ghana with trusted, skilled, and professional artisans for high-quality home, office, and construction work.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
